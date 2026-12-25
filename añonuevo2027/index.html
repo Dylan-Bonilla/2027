@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="Una historia especial para recibir el 2027.">
+
+    <title>El comienzo de nuestras próximas páginas ♡</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- TIPOGRAFÍAS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS PRINCIPAL -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JAVASCRIPT PRINCIPAL -->
+    <script src="script.js" defer></script>
+</head>
+
+<audio
+    id="background-music"
+    src="assets/audio/music/Divenire.mp3"
+    loop
+    preload="auto">
+</audio>
+
+<body>
+
+    <!-- =====================================
+         1. PANTALLA DE ESPERA
+    ====================================== -->
+
+    <section id="waiting-screen" class="screen waiting-screen">
+
+        <div class="stars-background" aria-hidden="true"></div>
+
+        <div class="waiting-content">
+
+            <span class="eyebrow">
+                31 · 12 · 2026
+            </span>
+
+            <h1>
+                Hay historias que merecen
+                <span>un momento especial.</span>
+            </h1>
+
+            <p>
+                Esta tiene una página reservada
+                para el comienzo de un nuevo año.
+            </p>
+
+            <div class="waiting-decoration" aria-hidden="true">
+                ✦
+            </div>
+
+            <p class="waiting-message">
+                Todavía no es el momento de abrir este libro.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         2. EXPERIENCIA PRINCIPAL
+    ====================================== -->
+
+    <main id="main-experience" class="screen main-experience hidden">
+
+        <!-- ESCENARIO DE LA BIBLIOTECA 3D -->
+
+        <div class="library-background" aria-hidden="true">
+
+            <div class="library-wall">
+
+                <!-- VENTANA -->
+
+                <div class="library-window">
+
+                    <div class="window-cross vertical"></div>
+                    <div class="window-cross horizontal"></div>
+                    <div class="window-sky"></div>
+
+                </div>
+
+
+                <!-- ESTANTERÍA IZQUIERDA -->
+
+                <div class="library-shelf shelf-left">
+
+                    <div class="shelf-row"></div>
+                    <div class="shelf-row"></div>
+                    <div class="shelf-row"></div>
+
+                </div>
+
+
+                <!-- ESTANTERÍA DERECHA -->
+
+                <div class="library-shelf shelf-right">
+
+                    <div class="shelf-row"></div>
+                    <div class="shelf-row"></div>
+                    <div class="shelf-row"></div>
+
+                </div>
+
+
+                <!-- ARCO CENTRAL -->
+
+                <div class="library-arch"></div>
+
+            </div>
+
+
+            <!-- SUELO -->
+
+            <div class="library-floor"></div>
+
+        </div>
+
+
+        <!-- PARTÍCULAS ANIMADAS -->
+
+        <canvas
+            id="particle-canvas"
+            aria-hidden="true"
+        ></canvas>
+
+
+        <!-- ILUMINACIÓN AMBIENTAL -->
+
+        <div class="ambient-light" aria-hidden="true"></div>
+
+
+        <!-- =====================================
+             3. ENCABEZADO
+        ====================================== -->
+
+        <header class="site-header">
+
+            <span class="header-date">
+                01.01.2027
+            </span>
+
+            <button
+                id="sound-toggle"
+                class="sound-toggle"
+                type="button"
+                aria-label="Activar o desactivar música"
+                aria-pressed="false"
+            >
+                ♫
+            </button>
+
+        </header>
+
+
+        <!-- =====================================
+             4. PORTADA DEL LIBRO
+        ====================================== -->
+
+        <section id="chapter-1" class="chapter active">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">
+                    UNA HISTORIA PARA RECIBIR 2027
+                </span>
+
+                <h1 class="main-title">
+                    El comienzo de
+                    <span>nuestras próximas páginas</span>
+                </h1>
+
+                <p class="chapter-description">
+                    Algunas historias no necesitan terminar
+                    para convertirse en algo extraordinario.
+                    A veces, simplemente necesitan una página más.
+                </p>
+
+
+                <!-- LIBRO TRIDIMENSIONAL -->
+
+                <div class="book-container">
+
+                    <div
+                        id="main-book"
+                        class="main-book"
+                        role="img"
+                        aria-label="Un antiguo libro esperando ser abierto"
+                    >
+
+                        <!-- CONTRAPORTADA -->
+
+                        <div class="book-back"></div>
+
+
+                        <!-- BLOQUE DE PÁGINAS -->
+
+                        <div class="book-pages">
+
+                            <div class="book-page page-one"></div>
+                            <div class="book-page page-two"></div>
+                            <div class="book-page page-three"></div>
+
+                        </div>
+
+
+                        <!-- CUBIERTA FRONTAL -->
+
+                        <div class="book-cover">
+
+                            <!-- EXTERIOR DE LA CUBIERTA -->
+
+                            <div class="book-cover-front">
+
+                                <span class="book-ornament">✦</span>
+
+                                <h2>
+                                    Nuestras
+                                    próximas
+                                    páginas
+                                </h2>
+
+                                <span class="book-divider"></span>
+
+                                <p>
+                                    Una historia que continúa
+                                </p>
+
+                                <span class="book-ornament">♡</span>
+
+                            </div>
+
+
+                            <!-- INTERIOR DE LA CUBIERTA -->
+
+                            <div class="book-cover-inside">
+
+                                <span>✦</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- LOMO DEL LIBRO -->
+
+                        <div class="book-spine"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTÓN DE APERTURA -->
+
+                <button
+                    id="start-button"
+                    class="primary-button"
+                    type="button"
+                >
+                    Abrir nuestro libro
+                    <span>✦</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             5. CAPÍTULO I
+        ====================================== -->
+
+        <section id="chapter-2" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">CAPÍTULO I</span>
+
+                <h2>Lo que dejó este año</h2>
+
+                <div id="memories-content"></div>
+
+            <p>
+                Hay años que pasan sin dejar demasiado ruido,
+                y otros que, de alguna manera, terminan
+                convirtiéndose en parte de nosotros.
+            </p>
+
+            <p>
+                2026 fue uno de esos años. Un año de momentos
+                inesperados, conversaciones, aprendizajes
+                y recuerdos que merecen quedarse entre estas páginas.
+            </p>
+
+            <p>
+                Y entre todas las cosas que sucedieron,
+                hubo una que hizo que este año tuviera
+                un significado especial: tú.
+            </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             6. CAPÍTULO II
+        ====================================== -->
+
+        <section id="chapter-3" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">CAPÍTULO II</span>
+
+                <h2>Lo que significas para mí</h2>
+
+                <div id="meaning-content"></div>
+
+                <p>
+                    A veces, las palabras no son suficientes para expresar
+                    lo que alguien significa para nosotros. Pero aún así,
+                    quiero intentarlo.
+                </p>
+
+                <p>
+                    Porque eres esa persona que hace que mi vida sea más hermosa,
+                    le diste un significado a mi vida, me diste un motivo para seguir adelante,
+                    me enseñaste lo que significa amar y ser amado, me enseñaste a no rendirme
+                    y luchar por mis sueños, me enseñaste a ser mejor persona, me apoyastes en cada paso,
+                    y sin importar los problemas te quedaste y me ayudaste a cambiar lo que estaba mal,
+                    a aceptarme tal y como soy, y que no importa lo que pase, siempre estarás ahí para mí.
+                </p>
+
+                <p>
+                    Gracias por ser mi compañera, mi amiga, mi confidente y mi novia.
+                    Gracias por hacerme sentir especial y amado cada día.
+                    Gracias por ser tú, simplemente tú.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             7. CAPÍTULO III
+        ====================================== -->
+
+        <section id="chapter-4" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">CAPÍTULO III</span>
+
+                <h2>Dos lugares, un mismo cielo</h2>
+
+                <div id="distance-content"></div>
+
+                <p>
+                    A veces, la distancia puede parecer un obstáculo insuperable,
+                    pero en realidad, es solo una prueba de lo fuerte que es nuestro vínculo.
+                    Aunque estemos separados por kilómetros, siempre estamos conectados
+                    por el mismo cielo, las mismas estrellas y los mismos sentimientos.
+                </p>
+
+                <p>
+                    Y se que para ambos la distancia puede ser uno de los más grandes retos de esta relación,
+                    pero también se que juntos podemos superar cualquier obstáculo y que esté no será la excepción
+                    ya que podrán haber kilometros de distancia entre nosotros, pero nunca habrá distancia en nuestros corazones.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             8. CAPÍTULO IV
+        ====================================== -->
+
+        <section id="chapter-5" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">CAPÍTULO IV</span>
+
+                <h2>Las páginas que aún no existen</h2>
+
+                <div id="future-content"></div>
+
+                <p>
+                    El futuro es un libro en blanco, lleno de páginas que aún no existen.
+                    Pero lo emocionante es que tenemos la oportunidad de escribirlas juntos,
+                    de crear nuestra propia historia y de llenarla de momentos inolvidables.
+                </p>
+
+                <p>
+                    Puede que muchos duden de nosotros, y decir cosas como "Es solo una relación de adolecentes"
+                    pero se qu nuestro vinculo es más que eso, se que no solos seremos esa relación juvenil del otro
+                    y confio en que juntos podremos escribir un futuro, cumplir esos sueños de los que tanto hablamos,
+                    y se que algún dia podre decirte "Viste que si nos hibamos a casar amor"
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             9. CAPÍTULO V
+        ====================================== -->
+
+        <section id="chapter-6" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">CAPÍTULO V</span>
+
+                <h2>Lo que deseo para ti</h2>
+
+                <div id="wishes-content"></div>
+
+                <p>
+                    deseo que este nuevo año te traiga alegría, amor y éxito en todo lo que emprendas,
+                    que cumplas cada uno de tus metas y sueños, que cada dia aprendas cosas nuevas, que
+                    siempre encuentres la fuerza para superar cualquier desafío, y que seas feliz en cada momento de tu vida,
+                    y espero que este año sea el comienzo de un capítulo lleno de bendiciones y momentos inolvidables para ti
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             10. PRIMERA CARTA
+        ====================================== -->
+
+        <section id="chapter-7" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">
+                    UNA PÁGINA ESCRITA PARA TI
+                </span>
+
+                <h2>Con todo lo que llevo dentro</h2>
+
+                <div id="first-letter-content"></div>
+
+                <p>
+                    Te escribo estas palabras con el corazón lleno de amor,
+                    Te amo, con toda mi alma y cada día que pasa, mi amor por ti crece más y más,
+                    eres un tesoro invaluable en mi vida, eres ese sol que me ilumina en mis dias oscuros,
+                    eres el motivo por el que sonrío cada día, y no puedo imaginar mi vida sin ti,
+                    y quiero que sepas que siempre estaré ahí para ti, sin importar que,
+                    gracias, por compartir tu vida conmigo, por quedarte despues de cada pelea, y ayudarme a mejorar
+                    mi forma de ser, por enseñarme que soy perfecto tal y como soy y que tu me amas por lo que soy,
+                    gracias por todas esas veces que confiaste en mi esas cosas que eran super delicadas en tu vida y me las contaste,
+                    gracias por darme tanta paz y seguridad con tus abrazos y sentirme tan calentito y amado estando en tus brazos,
+                    gracias por tomarte tu tiempo para aprender como funciona mi mente al punto que sabes todo de mi,
+                    de todo corazón, muchas gracias por la oportunidad que me diste de estar a tu lado
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             11. BIENVENIDA A 2027
+        ====================================== -->
+
+        <section id="chapter-8" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">
+                    01 · 01 · 2027
+                </span>
+
+                <h2>
+                    Bienvenido,
+                    <span>2027</span>
+                </h2>
+
+                <div id="celebration-content"></div>
+
+                <p>
+                    Que este nuevo año nos traiga nuevas aventuras, nuevas oportunidades y nuevos recuerdos juntos,
+                    que cada día esté lleno de amor, felicidad y gratitud, y que podamos seguir construyendo
+                    nuestra historia juntos, con cada página que escribamos en este libro de nuestras vidas
+                </p>
+
+                <p>
+                    Que este sea un año que nos una más como pareja, que nos haga crecer juntos, que las cosas sean mejores,
+                    y que podamos superar cualquier obstáculo que se nos presente, y que podamos seguir amándonos
+                    y apoyándonos mutuamente en cada paso del camino, y que podamos seguir construyendo un futuro tu y yo cariño
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             12. ÚLTIMA PÁGINA SECRETA
+        ====================================== -->
+
+        <section id="chapter-9" class="chapter hidden">
+
+            <div class="chapter-content">
+
+                <span class="eyebrow">
+                    TODAVÍA QUEDA ALGO
+                </span>
+
+                <h2>Todavía nos quedan páginas</h2>
+
+                <div id="secret-letter-content"></div>
+
+                <p>
+                    Y aunque este libro haya llegado a su fin, todavía nos quedan muchas páginas por escribir juntos,
+                    y estoy emocionado por todo lo que nos espera en este nuevo año, y por todas las aventuras que
+                    compartiremos, y por todos los recuerdos que crearemos, y por todo el amor que seguiremos construyendo,
+                    y quiero que sepas que siempre estaré aquí para ti, para amarte, apoyarte y cuidarte en cada paso del camino,
+                    y que juntos podemos enfrentar cualquier desafío y superar cualquier obstáculo, porque nuestro amor es fuerte
+                    y verdadero, y sé que juntos podemos lograr cualquier cosa que nos propongamos. 
+                </p>
+
+                <p>
+                    TE  AMO ♡
+                </p>
+
+                <p>
+                    Con todo mi amor, tu amore
+                </p>
+
+                <p>
+                    PD: Escucha toda la canción, me gusta porque se siente muy bonita (llore un poquito al escucharla mientras escribía esta carta)
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             13. NAVEGACIÓN ENTRE CAPÍTULOS
+        ====================================== -->
+
+        <nav
+            id="chapter-navigation"
+            class="chapter-navigation hidden"
+            aria-label="Navegación entre capítulos"
+        >
+
+            <button
+                id="previous-button"
+                class="navigation-button"
+                type="button"
+            >
+                ← Anterior
+            </button>
+
+            <span id="chapter-indicator">
+                1 / 9
+            </span>
+
+            <button
+                id="next-button"
+                class="navigation-button"
+                type="button"
+            >
+                Siguiente →
+            </button>
+
+        </nav>
+
+
+        <!-- =====================================
+             14. PIE DE PÁGINA
+        ====================================== -->
+
+        <footer class="site-footer">
+
+            <p>
+                Hecho con el ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
